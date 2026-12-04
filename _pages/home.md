@@ -83,9 +83,9 @@ Younger generations are less likely to own homes and increasingly report feeling
  
 </details>
 
+<details>
  <small><strong>Presented at:</strong> Statistics Norway\*, 2024 Royal Economic Society\*, University of Oslo\*, LSE Student Seminar\*, 12th Swedish National PhD Workshop in Finance\*, 18th PEJ Meeting\*, Sveriges Riksbank\*, 2026 IBEO Workshop\* <i>(\*co-author, + scheduled)</i></small>
-
-
+</details>
 
 ### Publications
 
